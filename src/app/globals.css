@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --color-gold: #c9a227;
+  --color-gold-light: #e0c158;
+  --color-espresso: #2b1d14;
+  --color-espresso-light: #4a3324;
+  --color-cream: #fbf7f0;
+  --color-ivory: #f3ebdd;
+
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-inter);
+}
+
+@theme inline {
+  --color-gold: var(--color-gold);
+  --color-gold-light: var(--color-gold-light);
+  --color-espresso: var(--color-espresso);
+  --color-espresso-light: var(--color-espresso-light);
+  --color-cream: var(--color-cream);
+  --color-ivory: var(--color-ivory);
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+}
+body {
+  background: var(--color-cream);
+  color: var(--color-espresso);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
